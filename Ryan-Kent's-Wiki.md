@@ -1,0 +1,5 @@
+# Lab 3 - Preliminary Project Idea
+
+One piece of open source software that interests me is [Audacity](https://github.com/audacity/audacity). It is an easy-to-use audio editor and recorder that has been around for quite a long time. It's very feature rich and its age is noticable - it has that legacy feel of an old Windows program. Another similar open source project is [WaveShop](https://github.com/victimofleisure/WaveShop). It has a focus on simple, visual audio editing that doesn't tamper with audio files and creates a crisp end result. I'm interested in creating a similar program to these, but a much dumbed-down and simpler version.
+
+I don't yet have many ideas for the actual implementation of the project. Obviously the front-end and UI would be big components of the project, but I don't have much experience with that kind of technology. My goals for the project are to create a toybox-style version of this kind of audio editing software that allows dragging and dropping of audio tracks with simple layering and mixing options. 
